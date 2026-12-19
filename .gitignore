@@ -145,3 +145,6 @@ mlruns/
 outputs/
 random_forest_dir/
 multirun/
+
+#Generated data cleaning output
+src/basic_cleaning/clean_sample.csv
